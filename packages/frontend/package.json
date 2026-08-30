@@ -34,7 +34,7 @@
     "clamp-js": "^0.7.0",
     "connected-react-router": "^6.9.2",
     "date-fns": "^2.28.0",
-    "http-proxy-middleware": "^2.0.6",
+    "http-proxy-middleware": "^2.0.10",
     "line-clamp": "1.0.0",
     "mock-amplify-auth": "^2.2.0",
     "react": "^16.12.0",
